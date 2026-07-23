@@ -1,0 +1,35 @@
+{
+  "tenant_id": "test_salon",
+  "salon_name": "Frontline Test Salon",
+  "timezone": "America/Los_Angeles",
+  "twilio_phone": "",
+  "owner_phone": "669-248-9997",
+  "owner_email": "frontline.solutions.team@gmail.com",
+  "calendar_provider": "calcom",
+
+  "_note": "Services map to real Cal.com event types. Duration and buffer are configured IN Cal.com (event type -> Limits tab), not here, because Cal.com does the availability math. duration_minutes below is informational/spoken-only and should mirror the Cal.com value. Add more services by creating event types in Cal.com, then re-run: python -m salon.scripts.list_availability to confirm.",
+
+  "services": [
+    {
+      "id": "haircut",
+      "name": "Haircut",
+      "duration_minutes": 15,
+      "buffer_minutes": 15,
+      "price": 45.0,
+      "provider_event_type_id": "6432202",
+      "aliases": ["cut", "trim", "hair cut", "haircut and style"]
+    }
+  ],
+
+  "stylists": [
+    {
+      "id": "frontline",
+      "name": "Alex",
+      "provider": "calcom",
+      "api_key": "env:CALCOM_API_KEY",
+      "username": "frontlinesolutions-zweznl",
+      "timezone": "America/Los_Angeles",
+      "service_ids": []
+    }
+  ]
+}
